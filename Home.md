@@ -1,5 +1,8 @@
 Welcome to the GeekText wiki 👋 Here, you will find all the essential information you need before diving into this project.
 
+### Team
+* [Google Calendar](https://calendar.google.com/calendar/u/0?cid=NzA1Yjc0MmU1ZmQyYTZlYzEzZDI3NmIwNWZiYzRjMjExNTFmMGMyODVhMDg3YTdmYzQyMjNlNzdlMjgxOGE2ZUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
+
 ### Branches
 * Feature: Introduce new features with branches named `feature/feature-name`.
 * Bug Fix: Address issues by creating branches named `fix/bug-description`.
