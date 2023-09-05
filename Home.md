@@ -2,6 +2,7 @@ Welcome to the GeekText wiki 👋 Here, you will find all the essential informat
 
 ### Team
 * [Google Calendar](https://calendar.google.com/calendar/u/0?cid=NzA1Yjc0MmU1ZmQyYTZlYzEzZDI3NmIwNWZiYzRjMjExNTFmMGMyODVhMDg3YTdmYzQyMjNlNzdlMjgxOGE2ZUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
+* [Google Drive](https://drive.google.com/drive/folders/1Gp6NOi0NdbYpiNiSOC5xCxGc16fDjfcm)
 
 ### Branches
 * Feature: Introduce new features with branches named `feature/feature-name`.
