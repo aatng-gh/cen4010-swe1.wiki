@@ -95,10 +95,6 @@ Display compelling and informative details about books for users.
 
 ---
 
-Here's the rewritten section using the `/api/books?author_id={author_id}` endpoint:
-
----
-
 ### **4. List Books Linked to a Specific Author**
 - **Purpose**: 
   - Display books associated with a particular author.
