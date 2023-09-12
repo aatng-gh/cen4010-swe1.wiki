@@ -69,7 +69,7 @@ Display compelling and informative details about books for users.
 
 ---
 
-### **3. Register an Author**
+### **3. Register an Author ✅**
 
 - **Purpose**: An administrator can register an author with necessary details.
 
