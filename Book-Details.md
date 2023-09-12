@@ -95,16 +95,19 @@ Display compelling and informative details about books for users.
 
 ---
 
+Here's the rewritten section using the `/api/books?author_id={author_id}` endpoint:
+
+---
+
 ### **4. List Books Linked to a Specific Author**
+- **Purpose**: 
+  - Display books associated with a particular author.
 
-- **Purpose**: List books linked to a specific author.
+- **Endpoint**: 
+  - `GET /api/books?author_id={author_id}`
 
-- **Endpoint**: `/api/authors/{author_id}/books`
-
-- **HTTP Method**: `GET`
-
-- **Path Parameter**:
-  - `author_id`: ID of the author whose books need to be retrieved.
+- **Query Parameter**: 
+  - `author_id`: ID of the author whose books are to be fetched.
 
 - **Response**: 
   - **Code**: 200 OK
@@ -132,6 +135,8 @@ Display compelling and informative details about books for users.
     ]
     ```
 
-- **Logic**: Given an author's ID, return the list of books associated with that author.
+- **Functionality**: 
+  - Based on the provided author's ID, retrieve and display the list of books related to that author.
 
+---
 ---
