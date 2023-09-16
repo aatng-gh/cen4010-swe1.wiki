@@ -10,5 +10,8 @@ Welcome to the GeekText wiki 👋 Here, you will find all the essential informat
 * Enhancement: Improve existing features with branches named `enhancement/enhancement-name`.
 * Documentation: Keep docs up-to-date with branches named `docs/document-topic`.
 
+### Guide to set up the environment
+* [Windows](https://github.com/aaronthangnguyen/cen4010-swe1/wiki/Guide-for-WIndows)
+
 ### Resources
 * [Spring Boot REST APIs](https://spring.io/guides/tutorials/rest/)
