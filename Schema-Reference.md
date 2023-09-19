@@ -1,4 +1,4 @@
-### Table: `authors`
+### Author
 
 | Column Name  | Data Type        | Constraints                 | Description                                    |
 |--------------|------------------|-----------------------------|------------------------------------------------|
@@ -9,7 +9,7 @@
 | publisher    | VARCHAR(255)     |                             | Publisher associated with the author          |
 
 
-### Table: `books`
+### Book
 
 | Column Name     | Data Type        | Constraints                  | Description                                     |
 |-----------------|------------------|------------------------------|-------------------------------------------------|
