@@ -1,6 +1,6 @@
 Display compelling and informative details about books for users.
 
-### **1. Add a New Book**
+### **1. Add a New Book ✅ **
 
 - **Purpose**: An administrator can add a book to the system with detailed information.
   
@@ -31,7 +31,7 @@ Display compelling and informative details about books for users.
 
 ---
 
-### **2. Fetch Book Details Using Its ISBN**
+### **2. Fetch Book Details Using Its ISBN ✅ **
 
 - **Purpose**: Fetch a book's details based on its ISBN.
 
@@ -95,7 +95,7 @@ Display compelling and informative details about books for users.
 
 ---
 
-### **4. List Books Linked to a Specific Author**
+### **4. List Books Linked to a Specific Author ✅ **
 - **Purpose**: 
   - Display books associated with a particular author.
 
